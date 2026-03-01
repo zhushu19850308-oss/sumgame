@@ -1,0 +1,5 @@
+{
+  "name": "SumStack",
+  "description": "A fast-paced number summing puzzle game. Match the target sum to clear blocks and prevent them from reaching the top.",
+  "requestFramePermissions": []
+}
